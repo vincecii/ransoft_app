@@ -190,7 +190,7 @@ def main():
         st.subheader("Input Features")
         st.caption(
             "Each field is the fastText embedding value of a Sysmon log field. "
-            "For real use, the CSV Upload mode is more practical."
+            "For efficiency and ease of use, uploading a CSV file is recommended"
         )
 
         inputs = {}
