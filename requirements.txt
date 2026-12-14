@@ -1,6 +1,6 @@
 streamlit
-joblib
-numpy
+joblib==1.6.0
+numpy==2.4.6
 pandas
 gdown
-scikit-learn
+scikit-learn==1.6.1
